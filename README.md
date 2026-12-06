@@ -1,5 +1,7 @@
 # MediBot — Hospital FAQ Assistant
 
+![MediBot screenshot](Screenshot%202025-01-26%20003114.png)
+
 MediBot is a Streamlit-oriented conversational prototype for answering common hospital-service questions. The documented design combines a predefined FAQ dataset with a Google Gemini fallback for questions that do not match the FAQ content.
 
 ## Features described by the project
@@ -54,3 +56,13 @@ The repository includes a requirements file and FAQ dataset. The application sou
 - Add input validation, rate limiting, and exception handling.
 - Make the FAQ dataset configurable and remove duplicated sample entries.
 - Add explicit disclaimers and human escalation for medical or emergency topics.
+
+## Deploy to Streamlit Community Cloud
+
+1. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
+2. Click **Create app**, pick this repository, branch `main`, and main file `custom-chatbot.py`.
+3. Under **Advanced settings → Secrets**, add:
+   ```toml
+   GOOGLE_API_KEY = "your-gemini-key"
+   ```
+4. Click **Deploy**.
